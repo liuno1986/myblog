@@ -6,6 +6,19 @@
     <description>Recent content on 我的博客</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
+<<<<<<< HEAD
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+=======
+    <lastBuildDate>Thu, 17 Dec 2026 15:25:26 +0800</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hello</title>
+      <link>http://localhost:1313/posts/hello/</link>
+      <pubDate>Thu, 17 Dec 2026 15:25:26 +0800</pubDate>
+      <guid>http://localhost:1313/posts/hello/</guid>
+      <description>&lt;p&gt;生活就像被强奸，越挣扎越痛苦，倒不如好好享受。
+《此刻的生活》开播了，第5集今天晚上，也就那样，不是很精彩。&lt;/p&gt;</description>
+    </item>
+>>>>>>> 4367752270471b08951ff2c2527bcf6816dec956
   </channel>
 </rss>
